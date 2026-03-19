@@ -19,99 +19,99 @@ protected:
 	// Called when the game starts or when spawned
 	virtual void BeginPlay() override;
 
-public:	
+public:
 	// Called every frame
 	virtual void Tick(float DeltaTime) override;
 
 	// Called to bind functionality to input
-	virtual void SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent) override;
+	virtual void SetupPlayerInputComponent(class UInputComponent *PlayerInputComponent) override;
 
 public:
-	UPROPERTY(VisibleAnywhere, Category=Camera)
-	class USpringArmComponent* springArmComp;
+	UPROPERTY(VisibleAnywhere, Category = Camera)
+	class USpringArmComponent *springArmComp;
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = Camera)
-	class UCameraComponent* tpsCamComp;
+	class UCameraComponent *tpsCamComp;
 
 public:
-	UPROPERTY(EditDefaultsOnly, Category="Input")
-	class UInputMappingContext* imc_TPS;
-	UPROPERTY(EditDefaultsOnly, Category="Input")
-	class UInputAction* ia_LookUp;
-	UPROPERTY(EditDefaultsOnly, Category="Input")
-	class UInputAction* ia_Turn;
+	UPROPERTY(EditDefaultsOnly, Category = "Input")
+	class UInputMappingContext *imc_TPS;
+	UPROPERTY(EditDefaultsOnly, Category = "Input")
+	class UInputAction *ia_LookUp;
+	UPROPERTY(EditDefaultsOnly, Category = "Input")
+	class UInputAction *ia_Turn;
 
-	// ÁÂ¿ì È¸Àü ÀÔ·Â Ã³¸®
-	void Turn(const struct FInputActionValue& inputValue);
-	// »óÇÏ È¸Àü ÀÔ·Â Ã³¸®
-	void LookUp(const struct FInputActionValue& inputValue);
+	// ì¢Œìš° íšŒì „ ì…ë ¥ ì²˜ë¦¬
+	void Turn(const struct FInputActionValue &inputValue);
+	// ìƒí•˜ íšŒì „ ì…ë ¥ ì²˜ë¦¬
+	void LookUp(const struct FInputActionValue &inputValue);
 
 	UPROPERTY(EditDefaultsOnly, Category = "Input")
-	class UInputAction* ia_Move;
-	// ÀÌµ¿ ¼Óµµ
+	class UInputAction *ia_Move;
+	// ì´ë™ ì†ë„
 	UPROPERTY(EditAnywhere, Category = PlayerSetting)
 	float walkSpeed = 600;
-	// ÀÌµ¿ ¹æÇâ
+	// ì´ë™ ë°©í–¥
 	FVector direction;
 
-	void Move(const struct FInputActionValue& inputValue);
+	void Move(const struct FInputActionValue &inputValue);
 
 	UPROPERTY(EditDefaultsOnly, Category = "Input")
-	class UInputAction* ia_Jump;
-	// Á¡ÇÁ ÀÔ·Â ÀÌº¥Æ® Ã³¸® ÇÔ¼ö
-	void InputJump(const struct FInputActionValue& inputValue);
+	class UInputAction *ia_Jump;
+	// ì í”„ ì…ë ¥ ì´ë²¤íŠ¸ ì²˜ë¦¬ í•¨ìˆ˜
+	void InputJump(const struct FInputActionValue &inputValue);
 
-	// ÇÃ·¹ÀÌ¾î ÀÌµ¿ Ã³¸®
+	// í”Œë ˆì´ì–´ ì´ë™ ì²˜ë¦¬
 	void PlayerMove();
 
-	// ÃÑ ½ºÄÌ·¹Å»¸Ş½Ã
-	UPROPERTY(VisibleAnywhere, Category=GunMesh)
-	class USkeletalMeshComponent* gunMeshComp;
+	// ì´ ìŠ¤ì¼ˆë ˆíƒˆë©”ì‹œ
+	UPROPERTY(VisibleAnywhere, Category = GunMesh)
+	class USkeletalMeshComponent *gunMeshComp;
 
-	// ÃÑ¾Ë °øÀå
-	UPROPERTY(EditDefaultsOnly, Category=BulletFactory)
+	// ì´ì•Œ ê³µì¥
+	UPROPERTY(EditDefaultsOnly, Category = BulletFactory)
 	TSubclassOf<class ABullet> bulletFactory;
 
 	UPROPERTY(EditDefaultsOnly, Category = "Input")
-	class UInputAction* ia_Fire;
-	// ÃÑ¾Ë ¹ß»ç Ã³¸®ÇÔ¼ö
-	void InputFire(const struct FInputActionValue& inputValue);
+	class UInputAction *ia_Fire;
+	// ì´ì•Œ ë°œì‚¬ ì²˜ë¦¬í•¨ìˆ˜
+	void InputFire(const struct FInputActionValue &inputValue);
 
-	// ½º³ªÀÌÆÛ°Ç ½ºÅÂÆ½¸Ş½Ã Ãß°¡
+	// ìŠ¤ë‚˜ì´í¼ê±´ ìŠ¤íƒœí‹±ë©”ì‹œ ì¶”ê°€
 	UPROPERTY(VisibleAnywhere, Category = GunMesh)
-	class UStaticMeshComponent* sniperGunComp;
+	class UStaticMeshComponent *sniperGunComp;
 
 	UPROPERTY(EditDefaultsOnly, Category = "Input")
-	class UInputAction* ia_GrenadeGun;
+	class UInputAction *ia_GrenadeGun;
 	UPROPERTY(EditDefaultsOnly, Category = "Input")
-	class UInputAction* ia_SniperGun;
-	// À¯ÅºÃÑ »ç¿ëÁßÀÎÁö ¿©ºÎ
+	class UInputAction *ia_SniperGun;
+	// ìœ íƒ„ì´ ì‚¬ìš©ì¤‘ì¸ì§€ ì—¬ë¶€
 	bool bUsingGrenadeGun = true;
-	// À¯ÅºÃÑÀ¸·Î º¯°æ
-	void ChangeToGrenadeGun(const struct FInputActionValue& inputValue);
-	// ½º³ªÀÌÆÛ°ÇÀ¸·Î º¯°æ
-	void ChangeToSniperGun(const struct FInputActionValue& inputValue);
+	// ìœ íƒ„ì´ìœ¼ë¡œ ë³€ê²½
+	void ChangeToGrenadeGun(const struct FInputActionValue &inputValue);
+	// ìŠ¤ë‚˜ì´í¼ê±´ìœ¼ë¡œ ë³€ê²½
+	void ChangeToSniperGun(const struct FInputActionValue &inputValue);
 
 	UPROPERTY(EditDefaultsOnly, Category = "Input")
-	class UInputAction* ia_Sniper;
-	// ½º³ªÀÌÆÛ Á¶ÁØÃ³¸®ÇÔ¼ö
-	void SniperAim(const struct FInputActionValue& inputValue);
-	// ½º³ªÀÌÆÛ Á¶ÁØ ÁßÀÎÁö ¿©ºÎ
+	class UInputAction *ia_Sniper;
+	// ìŠ¤ë‚˜ì´í¼ ì¡°ì¤€ì²˜ë¦¬í•¨ìˆ˜
+	void SniperAim(const struct FInputActionValue &inputValue);
+	// ìŠ¤ë‚˜ì´í¼ ì¡°ì¤€ ì¤‘ì¸ì§€ ì—¬ë¶€
 	bool bSniperAim = false;
-	// ½º³ªÀÌÆÛ UI À§Á¬ °øÀå
-	UPROPERTY(EditDefaultsOnly, Category=SniperUI)
+	// ìŠ¤ë‚˜ì´í¼ UI ìœ„ì ¯ ê³µì¥
+	UPROPERTY(EditDefaultsOnly, Category = SniperUI)
 	TSubclassOf<class UUserWidget> sniperUIFactory;
-	// ½º³ªÀÌÆÛ UI À§Á¬ ÀÎ½ºÅÏ½º
-	UPROPERTY( )
-	class UUserWidget* _sniperUI;
+	// ìŠ¤ë‚˜ì´í¼ UI ìœ„ì ¯ ì¸ìŠ¤í„´ìŠ¤
+	UPROPERTY()
+	class UUserWidget *_sniperUI;
 
-	// ÃÑ¾Ë ÆÄÆí È¿°ú °øÀå
-	UPROPERTY(EditAnywhere, Category=BulletEffect)
-	class UParticleSystem* bulletEffectFactory;
+	// ì´ì•Œ íŒŒí¸ íš¨ê³¼ ê³µì¥
+	UPROPERTY(EditAnywhere, Category = BulletEffect)
+	class UParticleSystem *bulletEffectFactory;
 
-	// ÀÏ¹İ Á¶ÁØ Å©·Î½ºÇì¾îUI À§Á¬
+	// ì¼ë°˜ ì¡°ì¤€ í¬ë¡œìŠ¤í—¤ì–´UI ìœ„ì ¯
 	UPROPERTY(EditDefaultsOnly, Category = SniperUI)
 	TSubclassOf<class UUserWidget> crosshairUIFactory;
-	// Å©·Î½ºÇì¾î ÀÎ½ºÅÏ½º
+	// í¬ë¡œìŠ¤í—¤ì–´ ì¸ìŠ¤í„´ìŠ¤
 	UPROPERTY()
-	class UUserWidget* _crosshairUI;
+	class UUserWidget *_crosshairUI;
 };

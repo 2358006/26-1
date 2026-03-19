@@ -6,7 +6,7 @@
 #include "Components/ActorComponent.h"
 #include "EnemyFSM.generated.h"
 
-// »ç¿ëÇÒ »óÅÂ Á¤ÀÇ
+// ì‚¬ìš©í•  ìƒíƒœ ì •ì˜
 UENUM(BlueprintType)
 enum class EEnemyState : uint8
 {
@@ -17,12 +17,12 @@ enum class EEnemyState : uint8
 	Die,
 };
 
-UCLASS( ClassGroup=(Custom), meta=(BlueprintSpawnableComponent) )
+UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent))
 class TPSPROJECT_API UEnemyFSM : public UActorComponent
 {
 	GENERATED_BODY()
 
-public:	
+public:
 	// Sets default values for this component's properties
 	UEnemyFSM();
 
@@ -30,58 +30,49 @@ protected:
 	// Called when the game starts
 	virtual void BeginPlay() override;
 
-public:	
+public:
 	// Called every frame
-	virtual void TickComponent(float DeltaTime, ELevelTick TickType, FActorComponentTickFunction* ThisTickFunction) override;
+	virtual void TickComponent(float DeltaTime, ELevelTick TickType, FActorComponentTickFunction *ThisTickFunction) override;
 
 public:
-	// »óÅÂ º¯¼ö
-	// ´ë±â »óÅÂ
-	void IdleState();
-	// ÀÌµ¿ »óÅÂ
-	void MoveState();
-	// °ø°İ »óÅÂ
-	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=FSM)
+	// ìƒíƒœ ë³€ìˆ˜
+	void IdleState(); // ëŒ€ê¸° ìƒíƒœ
+
+	void MoveState(); // ì´ë™ ìƒíƒœ
+
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = FSM)
 	EEnemyState mState = EEnemyState::Idle;
-	void AttackState();
-	// ÇÇ°İ »óÅÂ
-	void DamageState();	
-	// Á×À½ »óÅÂ
-	void DieState();
+	void AttackState(); // ê³µê²© ìƒíƒœ
 
-	// ´ë±â ½Ã°£
-	UPROPERTY(EditDefaultsOnly, Category=FSM)
-	float idleDelayTime = 2;
-	// °æ°ú ½Ã°£
-	float currentTime = 0;
+	void DamageState(); // í”¼ê²© ìƒíƒœ
 
-	// Å¸±ê
-	UPROPERTY(VisibleAnywhere, Category=FSM)
-	class ATPSPlayer* target;
+	void DieState(); // ì£½ìŒ ìƒíƒœ
 
-	// ¼ÒÀ¯ ¾×ÅÍ
+	UPROPERTY(EditDefaultsOnly, Category = FSM)
+	float idleDelayTime = 2; // ëŒ€ê¸° ì‹œê°„
+	float currentTime = 0;	 // ê²½ê³¼ ì‹œê°„
+
+	UPROPERTY(VisibleAnywhere, Category = FSM)
+	class ATPSPlayer *target; // íƒ€ê¹ƒ
+
+	// ì†Œìœ  ì•¡í„°
 	UPROPERTY()
-	class AEnemy* me;
+	class AEnemy *me;
 
-	// °ø°İ ¹üÀ§
-	UPROPERTY(EditAnywhere, Category=FSM)
-	float attackRange = 150.0f;
+	UPROPERTY(EditAnywhere, Category = FSM)
+	float attackRange = 150.0f; // ê³µê²© ë²”ìœ„
 
-	// °ø°İ ´ë±â ½Ã°£
-	UPROPERTY(EditAnywhere, Category=FSM)
-	float attackDelayTime = 2.0f;
+	UPROPERTY(EditAnywhere, Category = FSM)
+	float attackDelayTime = 2.0f; // ê³µê²© ëŒ€ê¸° ì‹œê°„
 
-	// ÇÇ°İ ¾Ë¸² ÀÌº¥Æ® ÇÔ¼ö
-	void OnDamageProcess();
+	void OnDamageProcess(); // í”¼ê²© ì•Œë¦¼ ì´ë²¤íŠ¸ í•¨ìˆ˜
 
-	// Ã¼·Â
-	UPROPERTY(EditDefaultsOnly, BlueprintReadWrite, Category=FSM)
-	int32 hp = 3;
-	// ÇÇ°İ ´ë±â ½Ã°£
-	UPROPERTY(EditAnywhere, Category=FSM)
-	float damageDelayTime = 2.0f;
+	UPROPERTY(EditDefaultsOnly, BlueprintReadWrite, Category = FSM)
+	int32 hp = 3; // ì²´ë ¥
 
-	// ¾Æ·¡·Î »ç¶óÁö´Â ¼Óµµ
-	UPROPERTY(EditAnywhere, Category=FSM)
-	float dieSpeed = 50.0f;
+	UPROPERTY(EditAnywhere, Category = FSM)
+	float damageDelayTime = 2.0f; // í”¼ê²© ëŒ€ê¸° ì‹œê°„
+
+	UPROPERTY(EditAnywhere, Category = FSM)
+	float dieSpeed = 50.0f; // ì•„ë˜ë¡œ ì‚¬ë¼ì§€ëŠ” ì†ë„
 };

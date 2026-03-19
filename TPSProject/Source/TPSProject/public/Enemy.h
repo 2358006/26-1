@@ -19,15 +19,15 @@ protected:
 	// Called when the game starts or when spawned
 	virtual void BeginPlay() override;
 
-public:	
+public:
 	// Called every frame
 	virtual void Tick(float DeltaTime) override;
 
 	// Called to bind functionality to input
-	virtual void SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent) override;
+	virtual void SetupPlayerInputComponent(class UInputComponent *PlayerInputComponent) override;
 
 public:
-	// Àû AI °ü¸® ÄÄÆ÷³ÍÆ® Å¬·¡½º
-	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category=FSMComponent)
-	class UEnemyFSM* fsm;
+	// ì  AI ê´€ë¦¬ ì»´í¬ë„ŒíŠ¸ í´ë˜ìŠ¤
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = FSMComponent)
+	class UEnemyFSM *fsm;
 };
