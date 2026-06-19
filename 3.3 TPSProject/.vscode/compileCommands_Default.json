@@ -1,0 +1,202 @@
+[
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\TPSProject.Build.cs",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\private\\Bullet.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\private\\Enemy.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\private\\EnemyAnim.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\private\\EnemyFSM.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\private\\EnemyManager.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\private\\PlayerAnim.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\private\\PlayerBaseComponent.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\private\\PlayerFire.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\private\\PlayerMove.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\private\\TPSPlayer.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\private\\TPSProject.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\private\\TPSProjectGameModeBase.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\public\\Bullet.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\public\\Enemy.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\public\\EnemyAnim.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\public\\EnemyFSM.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\public\\EnemyManager.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\public\\PlayerAnim.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\public\\PlayerBaseComponent.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\public\\PlayerFire.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\public\\PlayerMove.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\public\\TPSPlayer.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\public\\TPSProject.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "D:\\3.3 TPSProject - BetaType 5.7\\Source\\TPSProject\\public\\TPSProjectGameModeBase.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\3.3 TPSProject - BetaType 5.7\\.vscode\\compileCommands_Default\\TPSProject.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	}
+]
